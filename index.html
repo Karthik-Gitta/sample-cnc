@@ -1,0 +1,1316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>COOKIES AND CREAM (CNC)</title>
+    <meta
+      name="description"
+      content="Welcome to Cookies and Cream (CNC) - Nizamabad's favorite cafe for artisan thick shakes, freshly ground Arabica coffee, handcrafted pizzas, burgers, waffles, and cozy hangout vibes."
+    />
+    <meta
+      name="keywords"
+      content="Cookies and Cream Nizamabad, CNC cafe, cafes in Nizamabad, thick shakes Nizamabad, coffee shop, waffles, artisan cafe"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./favicon.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./components.css" />
+  </head>
+  <body>
+    <!-- Top Announcement & Live Open/Closed Bar -->
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <a
+            href="tel:+918885366660"
+            class="topbar-item"
+            title="Call primary cafe line"
+          >
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 88853 66660</span>
+          </a>
+          <a
+            href="tel:+918466866660"
+            class="topbar-item"
+            title="Call secondary cafe line"
+          >
+            <i class="fa-solid fa-mobile-screen"></i>
+            <span>+91 84668 66660</span>
+          </a>
+          <a
+            href="mailto:cookiesncreamscnc@gmail.com"
+            class="topbar-item"
+            title="Email us"
+          >
+            <i class="fa-solid fa-envelope"></i>
+            <span>cookiesncreamscnc@gmail.com</span>
+          </a>
+        </div>
+        <div class="topbar-right">
+          <div class="live-status-pill is-open" id="topbarStatusPill">
+            <span class="live-status-dot"></span>
+            <span>Checking Cafe Hours...</span>
+          </div>
+          <span class="topbar-item topbar-hours-label">
+            <i class="fa-regular fa-clock"></i> 11:00 AM - 10:30 PM Daily
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Sticky Navbar -->
+    <header class="site-header">
+      <div class="container">
+        <nav class="navbar">
+          <!-- Brand Logo & Identity -->
+          <a
+            href="index.html"
+            class="brand-link"
+            aria-label="Cookies N Creams Home"
+          >
+            <img
+              src="./fulllogo.png"
+              alt="Cookies N Creams - Crafting Sweet Moments"
+              class="brand-full-logo"
+            />
+          </a>
+
+          <!-- Desktop Navigation Links -->
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="menu.html" class="nav-link">Menu</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li>
+              <a href="contact.html" class="nav-link">Contact &amp; Visit</a>
+            </li>
+          </ul>
+
+          <!-- Header Actions -->
+          <div class="nav-actions">
+            <a href="#delivery-section" class="btn btn-gold btn-sm">
+              <i class="fa-solid fa-bag-shopping"></i> Order Online
+            </a>
+            <button
+              type="button"
+              class="mobile-nav-toggle"
+              aria-label="Open mobile navigation menu"
+            >
+              <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-drawer-overlay"></div>
+    <aside class="mobile-drawer">
+      <div class="drawer-header">
+        <div class="brand-text-block">
+          <span class="brand-title">COOKIES <span>N</span> CREAMS</span>
+          <span class="brand-tagline">Crafting Sweet Moments</span>
+        </div>
+        <button type="button" class="drawer-close" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="drawer-status-wrap">
+        <div class="live-status-pill is-open drawer-status-pill">
+          <span class="live-status-dot"></span>
+          <span>Checking Hours...</span>
+        </div>
+      </div>
+
+      <ul class="drawer-nav">
+        <li>
+          <a href="index.html" class="drawer-link active">
+            <i class="fa-solid fa-house"></i> Home
+          </a>
+        </li>
+        <li>
+          <a href="menu.html" class="drawer-link">
+            <i class="fa-solid fa-utensils"></i> Explore Menu
+          </a>
+        </li>
+        <li>
+          <a href="about.html" class="drawer-link">
+            <i class="fa-solid fa-heart"></i> Our Story &amp; Vibe
+          </a>
+        </li>
+        <li>
+          <a href="contact.html" class="drawer-link">
+            <i class="fa-solid fa-location-dot"></i> Contact &amp; Directions
+          </a>
+        </li>
+        <li>
+          <a href="#delivery-section" class="drawer-link drawer-delivery-link">
+            <i class="fa-solid fa-motorcycle"></i> Order Delivery (Swiggy /
+            Zomato)
+          </a>
+        </li>
+      </ul>
+
+      <div class="drawer-info">
+        <div class="drawer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <a href="tel:+918885366660">+91 88853 66660</a><br />
+            <a href="tel:+918466866660">+91 84668 66660</a>
+          </div>
+        </div>
+        <div class="drawer-contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Srinagar Colony, Vinayak Nagar, Nizamabad - 503003</span>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-bg-container">
+          <img
+            src="./bg.png"
+            alt="Cookies N Creams Cafe Ambience"
+            class="hero-bg-media"
+          />
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-star"></i> Nizamabad's Favorite Cozy Cafe
+          </div>
+
+          <h1 class="hero-title"><span class="brand-bebas">Cookies N Creams</span></h1>
+
+          <p class="hero-subtitle">
+            Indulge in artisanal thick shakes, freshly brewed coffee, and
+            handcrafted baked pizzas in an inviting, luxury-inspired ambience.
+          </p>
+
+          <!-- Quick Highlights Bar -->
+          <div class="hero-features-bar">
+            <div class="hero-feature-item">
+              <div class="hero-feature-icon">
+                <i class="fa-solid fa-mug-hot"></i>
+              </div>
+              <div class="hero-feature-text">
+                <h2>Freshly Brewed</h2>
+                <p>Rich Coffee Blends</p>
+              </div>
+            </div>
+
+            <div class="hero-feature-item">
+              <div class="hero-feature-icon">
+                <i class="fa-solid fa-ice-cream"></i>
+              </div>
+              <div class="hero-feature-text">
+                <h2>Artisanal Shakes</h2>
+                <p>Decadent Thick Shakes</p>
+              </div>
+            </div>
+
+            <div class="hero-feature-item">
+              <div class="hero-feature-icon">
+                <i class="fa-solid fa-couch"></i>
+              </div>
+              <div class="hero-feature-text">
+                <h2>Cozy Ambience</h2>
+                <p>AC Comfort &amp; Free Wi-Fi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Summary Cards Section -->
+      <section class="section section-pattern">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag"
+              ><i class="fa-solid fa-sparkles"></i> The CNC Experience</span
+            >
+            <h2 class="section-title">
+              <span class="serif">Why Nizamabad Loves</span> <span class="brand-bebas">Cookies N Creams</span>
+            </h2>
+            <p class="section-desc">
+              From evening catch-ups with friends to indulgent dessert cravings,
+              we craft every dish and beverage with uncompromising passion and
+              fresh ingredients.
+            </p>
+          </div>
+
+          <div class="highlights-grid">
+            <article class="highlight-card">
+              <div class="highlight-icon-box">
+                <i class="fa-solid fa-mug-saucer"></i>
+              </div>
+              <h3 class="highlight-title">Coffee &amp; Brews</h3>
+              <p class="highlight-desc">
+                From velvety Iced Spanish Lattes and creamy Oreo Frappes to
+                refreshing Iced Matcha Lattes and intense Americanos, our
+                counter brews perfection in every single cup.
+              </p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon-box">
+                <i class="fa-solid fa-glass-water"></i>
+              </div>
+              <h3 class="highlight-title">Thick Shakes</h3>
+              <p class="highlight-desc">
+                Loaded with rich Oreo Brownie Shakes, Ferrero Hazelnut, Nutella
+                Fusion, and crunchy Lotus Biscoff Shakes. Thick, rich, and
+                unforgettable.
+              </p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon-box">
+                <i class="fa-solid fa-pizza-slice"></i>
+              </div>
+              <h3 class="highlight-title">Savory Treats</h3>
+              <p class="highlight-desc">
+                Crispy paneer and chicken burgers, loaded peri-peri cheese
+                fries, crunchy veg and chicken club sandwiches, and sizzling
+                specialty pizzas like the CNC Special Pizzas made hot to order.
+              </p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon-box">
+                <i class="fa-solid fa-couch"></i>
+              </div>
+              <h3 class="highlight-title">Aesthetic Ambience</h3>
+              <p class="highlight-desc">
+                Designed with deep forest green hues, warm ambient lighting,
+                comfortable seating, and cozy corners perfect for celebrations,
+                relaxing dates, and enjoying comforting treats.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Highlights Preview -->
+      <section class="section section-cream">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag"
+              ><i class="fa-solid fa-crown"></i> Chef's Recommendations</span
+            >
+            <h2 class="section-title">
+              Most Loved <span class="serif">Cafe Signatures</span>
+            </h2>
+            <p class="section-desc">
+              From sizzling continental & Indo-Chinese favorites to rich shakes
+              and artisan coffees — a preview of what awaits you at our tables.
+            </p>
+          </div>
+
+          <div class="grid-container signatures-grid-wrap">
+            <!-- Card 1 -->
+            <article class="item-box lift-box">
+              <div class="dark-top-section">
+                <div class="status-badge">CLASSIC</div>
+                <div class="veg-indicator" title="Vegetarian">
+                  <span class="diet-symbol-circle"></span>
+                </div>
+                <img
+                  src="./cappuccino.png"
+                  alt="Cappuccino"
+                  class="card-image"
+                />
+              </div>
+              <div class="content-area">
+                <div class="title-row">
+                  <h3 class="item-title">Cappuccino</h3>
+                </div>
+                <div class="category-label">BREWS</div>
+                <p class="item-description">
+                  Rich espresso combined with equal parts steamed milk and
+                  velvety microfoam, poured to perfection and topped with
+                  delicate latte art.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="item-box lift-box">
+              <div class="dark-top-section">
+                <div class="status-badge">MUST TRY</div>
+                <div class="veg-indicator" title="Vegetarian">
+                  <span class="diet-symbol-circle"></span>
+                </div>
+                <img src="./tiramisu.png" alt="TIRAMISU" class="card-image" />
+              </div>
+              <div class="content-area">
+                <div class="title-row">
+                  <h3 class="item-title">Tiramisu</h3>
+                </div>
+                <div class="category-label">DESSERTS</div>
+                <p class="item-description">
+                  Espresso-soaked sponge layered with whipped mascarpone cream,
+                  dusted generously with rich Dutch cocoa powder and garnished
+                  with dark chocolate batons.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="item-box lift-box">
+              <div class="dark-top-section">
+                <div class="status-badge">CHEF'S CHOICE</div>
+                <div class="non-veg-indicator" title="Non-Vegetarian">
+                  <span class="diet-symbol-triangle"></span>
+                </div>
+                <img
+                  src="./burger.png"
+                  alt="Crispy Chicken Burger"
+                  class="card-image"
+                />
+              </div>
+              <div class="content-area">
+                <div class="title-row">
+                  <h3 class="item-title">Crispy Chicken Burger</h3>
+                </div>
+                <div class="category-label">BURGERS</div>
+                <p class="item-description">
+                  Golden-fried crunchy chicken fillet layered with spicy
+                  peri-peri mayo, melted cheese sauce, fresh tomatoes, and crisp
+                  iceberg lettuce in a toasted sesame bun.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="item-box lift-box">
+              <div class="dark-top-section">
+                <div class="status-badge">BESTSELLER</div>
+                <div class="veg-indicator" title="Vegetarian">
+                  <span class="diet-symbol-circle"></span>
+                </div>
+                <img
+                  src="./pizza.png"
+                  alt="Paneer Grill Pizza"
+                  class="card-image"
+                />
+              </div>
+              <div class="content-area">
+                <div class="title-row">
+                  <h3 class="item-title">Paneer Grill Pizza</h3>
+                </div>
+                <div class="category-label">PIZZAS</div>
+                <p class="item-description">
+                  Hand-stretched crust topped with spiced grill paneer cubes,
+                  zesty marinara sauce, melted mozzarella cheese, crunchy bell
+                  peppers, and aromatic herbs.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="text-center-block">
+            <a href="menu.html" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-list"></i> Browse Full Menu
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Photo Gallery Section -->
+      <section class="section section-dark" id="gallery-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag"
+              ><i class="fa-solid fa-camera"></i> Visual Gallery</span
+            >
+            <h2 class="section-title">
+              CNC <span class="serif">Gallery</span>
+            </h2>
+            <p class="section-desc">
+              Experience our cozy vibes, barista pours, decadent desserts, and
+              warm gatherings through our lens.
+            </p>
+          </div>
+
+          <!-- Gallery Category Filters -->
+          <div class="gallery-filters">
+            <button
+              type="button"
+              class="gallery-filter-btn active"
+              data-gallery-filter="all"
+            >
+              All Moments
+            </button>
+            <button
+              type="button"
+              class="gallery-filter-btn"
+              data-gallery-filter="ambience"
+            >
+              Ambience &amp; Interiors
+            </button>
+            <button
+              type="button"
+              class="gallery-filter-btn"
+              data-gallery-filter="shakes"
+            >
+              Shakes &amp; Desserts
+            </button>
+            <button
+              type="button"
+              class="gallery-filter-btn"
+              data-gallery-filter="coffee"
+            >
+              Artisan Coffee
+            </button>
+            <button
+              type="button"
+              class="gallery-filter-btn"
+              data-gallery-filter="savory"
+            >
+              Savory
+            </button>
+          </div>
+
+          <!-- Interactive Gallery Grid -->
+          <div class="interactive-gallery-grid">
+            <article class="gallery-card" data-category="ambience">
+              <img
+                src="./ambience1.png"
+                alt="Cozy Green Lounge and Sofa Corners"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Cozy Green Lounge &amp; Sofa Corners
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="ambience">
+              <img
+                src="./ambience2.png"
+                alt="Warm Evening Glow at Vinayak Nagar"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Warm Evening Glow at Vinayak Nagar
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="shakes">
+              <img
+                src="./thickshake.png"
+                alt="Thick Oreo Milkshake"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Thick Oreo Milkshake
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="shakes">
+              <img
+                src="./mangomatcha.png"
+                alt="Mango Matcha"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Mango Matcha
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="shakes">
+              <img
+                src="./hotchocolate.png"
+                alt="Hot Chocolate"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Hot Chocolate
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="shakes">
+              <img
+                src="./blueberrymatcha.png"
+                alt="Blueberry Matcha"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Blueberry Matcha
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="shakes">
+              <img
+                src="./cheesecake.png"
+                alt="Nutella Cheesecake"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Nutella Cheesecake
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="coffee">
+              <img
+                src="./cranberryexpresso.png"
+                alt="Cranberry Expresso"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Cranberry Expresso
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="coffee">
+              <img
+                src="./coffee.png"
+                alt="Cappuccino"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Cappuccino
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="coffee">
+              <img
+                src="./orangemocktail.png"
+                alt="Spicy Orange Mocktail"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Spicy Orange Mocktail
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="savory">
+              <img
+                src="./pasta.png"
+                alt="Arrabbiata Sauce Pasta"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Arrabbiata Sauce Pasta 
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="savory">
+              <img
+                src="./whitepasta.png"
+                alt="Alfredo Sauce Pasta"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Alfredo Sauce Pasta 
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="savory">
+              <img
+                src="./cheesefries.png"
+                alt="Creamy Cheese Fries"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Creamy Cheese Fries
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="savory">
+              <img
+                src="./drumstick.png"
+                alt="Chicken Drumsticks"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Chicken Drumsticks
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="savory">
+              <img
+                src="./cheeseballs.png"
+                alt="Cheese Balls"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Cheese Balls
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+            <article class="gallery-card" data-category="savory">
+              <img
+                src="./kodivepudu.png"
+                alt="Kodi Vepudu"
+                class="gallery-card-img"
+              />
+              <div class="gallery-card-overlay">
+                <h3 class="gallery-card-title">
+                  Kodi Vepudu
+                </h3>
+              </div>
+              <div class="gallery-expand-icon">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Delivery Redirect Cards (Swiggy & Zomato) -->
+      <section class="delivery-section" id="delivery-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag"
+              ><i class="fa-solid fa-truck-fast"></i> Doorstep Indulgence</span
+            >
+            <h2 class="section-title">
+              Order Your Favorites <span class="serif">Delivered Fresh</span>
+            </h2>
+            <p class="section-desc">
+              Craving our signature thick shakes or pasta at home?
+              Order easily through our delivery partners.
+            </p>
+          </div>
+
+          <div class="delivery-grid-two">
+            <!-- Swiggy Card -->
+            <article class="delivery-card swiggy">
+              <div>
+                <div class="delivery-card-header">
+                  <div class="delivery-brand-badge">
+                    <div class="delivery-icon-box">
+                      <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <div class="delivery-brand-names">
+                      <h3>Swiggy</h3>
+                      <span>Cookies N Creams</span>
+                    </div>
+                  </div>
+                  <div class="delivery-rating">
+                    4.3 <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+
+                <div class="delivery-body">
+                  <p>
+                    Order fresh thick shakes, hot burgers, and artisan pizzas
+                    with fast delivery and real-time tracking right to your
+                    doorstep across Nizamabad.
+                  </p>
+                  <div class="delivery-perks">
+                    <span class="delivery-perk-chip"
+                      ><i class="fa-solid fa-bolt"></i> 30-40 Mins</span
+                    >
+                    <span class="delivery-perk-chip"
+                      ><i class="fa-solid fa-tag"></i> Special Offers</span
+                    >
+                    <span class="delivery-perk-chip"
+                      ><i class="fa-solid fa-shield-heart"></i>
+                      Contactless</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <a
+                href="https://www.swiggy.com/city/nizamabad/cookies-n-creams-near-abs-enclave-puhlong-x-road-rest872017"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="delivery-btn"
+                title="Open Swiggy Ordering"
+              >
+                <span>Order on Swiggy</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </article>
+
+            <!-- Zomato Card -->
+            <article class="delivery-card zomato">
+              <div>
+                <div class="delivery-card-header">
+                  <div class="delivery-brand-badge">
+                    <div class="delivery-icon-box">
+                      <i class="fa-solid fa-bowl-food"></i>
+                    </div>
+                    <div class="delivery-brand-names">
+                      <h3>Zomato</h3>
+                      <span>Cookies N Creams</span>
+                    </div>
+                  </div>
+                  <div class="delivery-rating">
+                    4.4 <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+
+                <div class="delivery-body">
+                  <p>
+                    Enjoy our complete cafe menu on Zomato with live order
+                    tracking, customer ratings, photo reviews, and exclusive app
+                    discounts.
+                  </p>
+                  <div class="delivery-perks">
+                    <span class="delivery-perk-chip"
+                      ><i class="fa-solid fa-clock"></i> Live Tracking</span
+                    >
+                    <span class="delivery-perk-chip"
+                      ><i class="fa-solid fa-percent"></i> Great Discounts</span
+                    >
+                    <span class="delivery-perk-chip"
+                      ><i class="fa-solid fa-medal"></i> Top Rated</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <a
+                href="https://www.zomato.com/nizamabad/cookies-n-creams-nizamabad-locality/order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="delivery-btn"
+                title="Open Zomato Ordering"
+              >
+                <span>Order on Zomato</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews & Testimonials Section -->
+      <section class="section section-pattern" id="reviews-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag"
+              ><i class="fa-solid fa-star"></i> Customer Testimonials</span
+            >
+            <h2 class="section-title">
+              What Nizamabad Says <span class="serif">About Us</span>
+            </h2>
+            <p class="section-desc">
+              We take pride in every smile, every cup, and every sweet
+              celebration hosted at our tables.
+            </p>
+
+            <!-- Google Rating Summary Badge -->
+            <div class="reviews-badge-wrap">
+              <div class="reviews-summary-badge">
+                <div class="reviews-score">
+                  <i class="fa-brands fa-google reviews-google-icon"></i>
+                  4.8
+                </div>
+                <div class="reviews-stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="reviews-count-text">
+                  Based on <strong>300+ Happy Reviews</strong> on Google
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card">
+              <i class="fa-solid fa-quote-right review-quote-icon"></i>
+              <div>
+                <div class="review-stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <div class="review-dish-tag">
+                  <i class="fa-solid fa-utensils"></i> Oreo Thick
+                  Shake
+                </div>
+                <p class="review-text">
+                  "Best cafe in Nizamabad without a doubt! Their Oreo thick
+                  shake is so dense, rich and full of real cookie crunch. The
+                  dark green ambience and polite staff make it our go-to hangout
+                  spot every weekend."
+                </p>
+              </div>
+              <div class="review-author">
+                <div class="review-avatar">RR</div>
+                <div class="review-author-info">
+                  <h3>Rohit Reddy</h3>
+                  <span>Local Guide &bull; Visited with Friends</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <i class="fa-solid fa-quote-right review-quote-icon"></i>
+              <div>
+                <div class="review-stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <div class="review-dish-tag">
+                  <i class="fa-solid fa-utensils"></i> Sizzling Brownie &amp;
+                  Fries
+                </div>
+                <p class="review-text">
+                  "We celebrated my daughter's birthday here in Vinayak Nagar.
+                  The sizzling brownie with ice cream was a showstopper! Loved
+                  the loaded peri-peri fries and quiet AC seating. Perfect
+                  family cafe."
+                </p>
+              </div>
+              <div class="review-author">
+                <div class="review-avatar">SR</div>
+                <div class="review-author-info">
+                  <h3>Sneha Rao</h3>
+                  <span>Verified Patron &bull; Family Celebration</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <i class="fa-solid fa-quote-right review-quote-icon"></i>
+              <div>
+                <div class="review-stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+                <div class="review-dish-tag">
+                  <i class="fa-solid fa-utensils"></i> Hazelnut Latte &amp;
+                  Pizza
+                </div>
+                <p class="review-text">
+                  "As a remote freelancer, finding a comfortable cafe with fast
+                  Wi-Fi and proper artisan coffee in Nizamabad was a game
+                  changer. The Spanish Caramel Latte and pizzas are
+                  top-tier!"
+                </p>
+              </div>
+              <div class="review-author">
+                <div class="review-avatar">AV</div>
+                <div class="review-author-info">
+                  <h3>Aditya Verma</h3>
+                  <span>Digital Creator &bull; Regular Visitor</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="text-center-mt">
+            <a
+              href="https://maps.app.goo.gl/3cD9z73zLeiVxMaR7"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline-dark"
+            >
+              <i class="fa-brands fa-google"></i> Read More Reviews on Google
+              Maps
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Frequently Asked Questions (FAQ) Section -->
+      <section class="section section-cream" id="faq-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag"
+              ><i class="fa-solid fa-circle-question"></i> Helpful
+              Information</span
+            >
+            <h2 class="section-title">
+              Frequently Asked <span class="serif">Questions</span>
+            </h2>
+            <p class="section-desc">
+              Got questions about our cafe, timings, menu, or party
+              reservations? Find quick answers below.
+            </p>
+          </div>
+
+          <div class="faq-container">
+            <div class="faq-item active">
+              <button class="faq-header" type="button">
+                <span>What are your cafe operating hours?</span>
+                <span class="faq-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  COOKIES N CREAMS is open
+                  <strong
+                    >all 7 days of the week from 11:00 AM to 10:30 PM</strong
+                  >
+                  without mid-day breaks. You can check our real-time
+                  Open/Closed indicator at the top of every page.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header" type="button">
+                <span>Do you have vegetarian and eggless dessert options?</span>
+                <span class="faq-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  Yes! We have an extensive range of 100% vegetarian dishes.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header" type="button">
+                <span
+                  >Can we host birthday parties or small group
+                  celebrations?</span
+                >
+                <span class="faq-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  Absolutely! We love hosting sweet celebrations. Please call us
+                  in advance at
+                  <a href="tel:+918885366660" class="faq-phone-link"
+                    >+91 88853 66660</a
+                  >
+                  or use our Contact page reservation form to reserve seating
+                  for your group.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header" type="button">
+                <span
+                  >Do you deliver via Swiggy and Zomato across Nizamabad?</span
+                >
+                <span class="faq-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  Yes, we are listed on both <strong>Swiggy</strong> and
+                  <strong>Zomato</strong>. You can click the delivery buttons on
+                  our website to jump straight to our live delivery menus.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header" type="button">
+                <span>Is parking and Wi-Fi available at the cafe?</span>
+                <span class="faq-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  Yes, we offer hassle-free parking for two-wheelers and cars
+                  outside our premises along with complimentary high-speed Wi-Fi
+                  and air-conditioned seating.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social Media Preview & Instagram Block -->
+      <section class="section section-pattern">
+        <div class="container">
+          <div class="section-header">
+
+            <h2 class="section-title">
+              Follow Our Sweet <span class="serif">Journey</span>
+            </h2>
+            <p class="section-desc">
+              Tag us in your stories when you visit! Join our growing community
+              of food and coffee lovers in Nizamabad.
+            </p>
+          </div>
+
+          <div class="text-center-block">
+            <a
+              href="https://www.instagram.com/cookiesncreams_cnc/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline-dark"
+            >
+              <i class="fa-brands fa-instagram"></i> Follow Us on Instagram
+              (@cookiesncreams_cnc)
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="brand-link">
+              <div class="brand-emblem-wrap">
+                <img
+                  src="./fulllogo.png"
+                  alt="Cookies and Cream Emblem"
+                  class="brand-emblem-img"
+                />
+              </div>
+            </a>
+            <p class="footer-about">
+              Nizamabad's destination for gourmet thick shakes, artisan
+              specialty coffees, chinese, pastas, pizzas, and comfortable
+              hangout vibes.
+            </p>
+            <div class="footer-socials">
+              <a
+                href="https://www.instagram.com/cookiesncreams_cnc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a
+                href="mailto:cookiesncreamscnc@gmail.com"
+                class="social-icon-btn"
+                aria-label="Email"
+              >
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="footer-col-title">Quick Navigation</h2>
+            <ul class="footer-links">
+              <li>
+                <a href="index.html"
+                  ><i class="fa-solid fa-angle-right"></i> Home</a
+                >
+              </li>
+              <li>
+                <a href="#gallery-section"
+                  ><i class="fa-solid fa-angle-right"></i> Photo Gallery</a
+                >
+              </li>
+              <li>
+                <a href="#delivery-section"
+                  ><i class="fa-solid fa-angle-right"></i> Swiggy &amp;
+                  Zomato</a
+                >
+              </li>
+              <li>
+                <a href="#reviews-section"
+                  ><i class="fa-solid fa-angle-right"></i> Customer Reviews</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="footer-col-title">Opening Hours</h2>
+            <div class="timing-box">
+              <div class="timing-days">Monday &ndash; Sunday (All 7 Days)</div>
+              <div class="timing-hours">11:00 AM &ndash; 10:30 PM</div>
+              <div class="live-status-pill is-open footer-timing-pill">
+                <span class="live-status-dot"></span>
+                <span>Open Now</span>
+              </div>
+              <p class="footer-timing-desc" data-cafe-timing-desc>
+                Serving fresh bakes, coffee, and savory treats all day long.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="footer-col-title">Visit &amp; Connect</h2>
+            <div class="footer-contact-list">
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <strong>COOKIES N CREAMS</strong><br />
+                  1/12-142/7/1, Srinagar Colony,<br />
+                  Vinayak Nagar, Nizamabad, Telangana &ndash; 503003
+                </div>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <a href="tel:+918885366660">+91 88853 66660</a><br />
+                  <a href="tel:+918466866660">+91 84668 66660</a>
+                </div>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <a href="mailto:cookiesncreamscnc@gmail.com"
+                    >cookiesncreamscnc@gmail.com</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>
+            &copy; 2024 COOKIES N CREAMS (CNC).
+          </div>
+          <div>All Rights Reserved.</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Floating Quick Action Bar -->
+    <div class="floating-action-bar">
+      <div class="floating-action-inner">
+        <a href="tel:+918885366660" class="floating-btn primary-call">
+          <i class="fa-solid fa-phone-volume"></i>
+          <span>Call Now</span>
+        </a>
+        <a href="menu.html" class="floating-btn">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Menu</span>
+        </a>
+        <a href="#gallery-section" class="floating-btn">
+          <i class="fa-solid fa-images"></i>
+          <span>Gallery</span>
+        </a>
+        <a href="contact.html#map-location" class="floating-btn">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Directions</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Back To Top Button -->
+    <button type="button" class="back-to-top" aria-label="Scroll back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="./main.js"></script>
+  </body>
+</html>
